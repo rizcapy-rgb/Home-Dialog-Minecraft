@@ -32,4 +32,3 @@ jobs:
           path: target/HomesDialog-*.jar
           if-no-files-found: error
           retention-days: 14
-          
